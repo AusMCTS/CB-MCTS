@@ -1,6 +1,8 @@
 # Adversarial MCTS
 
-This repository contains the source code for the environment constructors, planning algorithms, and simulations used for decentralised MCTS research, implemented in the Python programming language. The repository contains several folders:
+Boltzmann-based Exploration for Robust Decentralized Multi-Agent Planning (ICAPS-2026)
+
+This project contains the source code for the environment constructor, planning algorithms, and simulations used for the ICAPS 2026 paper listed above, implemented in the Python programming language. The repository contains several folders:
 
 - `algos`: standard tree search algorithm implementations,
 - `envs`: different environment constructors,
@@ -18,4 +20,17 @@ pip install -r requirements.txt
 Or use the [conda](https://docs.conda.io/projects/conda/en/stable/) to create a testing environment.
 ```bash
 conda create --name <env> --file requirements.txt
+```
+
+To cite this work: 
+```
+@inproceedings{nguyen2026boltzmann,
+  title={Boltzmann-based Exploration for Robust Decentralized Multi-Agent Planning},
+  author={Nguyen, Nhat and Nguyen, Duong and Rizzo, Gianluca and Nguyen, Hung},
+  booktitle={Proceedings of the International Conference on Automated Planning and Scheduling},
+  volume={36},
+  number={1},
+  pages={404--408},
+  year={2026}
+}
 ```
