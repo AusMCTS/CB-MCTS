@@ -1,4 +1,4 @@
-# Adversarial MCTS
+# CB-MCTS
 
 Boltzmann-based Exploration for Robust Decentralized Multi-Agent Planning (ICAPS-2026)
 
